@@ -3,7 +3,7 @@ title: 'Copilot Configuration Basics'
 description: 'Learn how to configure GitHub Copilot at user, workspace, and repository levels to optimize your AI-assisted development experience.'
 authors:
   - GitHub Copilot Learning Hub Team
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-25
 estimatedReadingTime: '10 minutes'
 tags:
   - configuration
@@ -208,6 +208,8 @@ In addition to repository-level skills, GitHub Copilot CLI supports **personal s
 The `~/.agents/skills/` path aligns with the VS Code GitHub Copilot for Azure extension's default skill discovery path, while `~/.copilot/skills/` matches the Copilot CLI configuration directory. Both are supported for personal skills.
 
 In trusted workspaces, Copilot CLI also loads project skills from `.copilot/skills/` and project MCP servers from `.copilot/mcp-config.json`, alongside the `.github/skills/` and `.mcp.json` locations.
+
+When a Copilot Connector is connected, you can invoke its bundled skills directly, such as `/workiqmcp` (v1.0.130 pre-releases or later).
 
 ### Saving Folder Access
 
