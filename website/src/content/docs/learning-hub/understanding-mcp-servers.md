@@ -3,7 +3,7 @@ title: 'Understanding MCP Servers'
 description: 'Learn how Model Context Protocol servers extend GitHub Copilot with access to external tools, databases, and APIs.'
 authors:
   - GitHub Copilot Learning Hub Team
-lastUpdated: 2026-12-24
+lastUpdated: 2026-12-26
 estimatedReadingTime: '8 minutes'
 tags:
   - mcp
@@ -49,6 +49,8 @@ GitHub Copilot provides several **built-in tools** that are always available:
 | `fetch` | Make HTTP requests to URLs |
 | `search` | Search across workspace files |
 | `github` | Interact with GitHub APIs |
+
+In Copilot CLI, you can authenticate the built-in GitHub MCP server separately from Copilot requests by setting the `COPILOT_GITHUB_MCP_TOKEN` environment variable (v1.0.130 pre-releases or later).
 
 **MCP tools** extend this with external capabilities:
 
